@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoLister - Privacy Policy</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.6; }
+        h1 { font-size: 1.8rem; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        h2 { font-size: 1.2rem; margin-top: 2rem; }
+        p { margin: 0.75rem 0; }
+        .updated { color: #666; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <h1>AutoLister - Privacy Policy</h1>
+    <p class="updated">Last updated: March 11, 2026</p>
+
+    <h2>Overview</h2>
+    <p>AutoLister is a personal-use desktop application for creating eBay listings in bulk. It is not a public service and does not collect data from third-party users.</p>
+
+    <h2>Data Collection</h2>
+    <p>AutoLister does not collect, store, or transmit any personal information to external servers beyond what is required to interact with the eBay API and Anthropic Claude API on behalf of the authenticated user.</p>
+
+    <h2>eBay Account Data</h2>
+    <p>When you authorize AutoLister with your eBay account, the application receives an OAuth access token and refresh token. These tokens are stored locally on your machine in a SQLite database and are used solely to interact with eBay's APIs to create and manage listings on your behalf. Tokens are never shared with third parties.</p>
+
+    <h2>Item Data</h2>
+    <p>Item photos and listing content remain on your local machine. Photos are uploaded to eBay only when you explicitly submit a listing. Item names and descriptions are sent to the Anthropic Claude API for content generation purposes only.</p>
+
+    <h2>Third-Party Services</h2>
+    <ul>
+        <li><strong>eBay API</strong> - Used to create and manage listings on your eBay account. Subject to <a href="https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260">eBay's Privacy Notice</a>.</li>
+        <li><strong>Anthropic Claude API</strong> - Used to generate listing descriptions and titles. Subject to <a href="https://www.anthropic.com/privacy">Anthropic's Privacy Policy</a>.</li>
+    </ul>
+
+    <h2>Data Storage</h2>
+    <p>All application data (sessions, listings, configuration, OAuth tokens) is stored in a local SQLite database on your machine. No data is stored on external servers operated by AutoLister.</p>
+
+    <h2>Contact</h2>
+    <p>For questions about this privacy policy, contact the application developer.</p>
+</body>
+</html>
